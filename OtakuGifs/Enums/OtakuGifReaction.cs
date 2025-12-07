@@ -52,6 +52,7 @@ public enum OtakuGifReaction
     Shrug,
     Shy,
     Sigh,
+    Sing,
     Sip,
     Slap,
     Sleep,

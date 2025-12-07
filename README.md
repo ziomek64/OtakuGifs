@@ -163,7 +163,7 @@ catch (OtakuGifsException ex)
 
 ## Available Reactions
 
-The library includes 76+ reaction types:
+The library includes 70 anime reaction types:
 
 - Airkiss, AngryStare, Bite, Bleh, Blush, Brofist
 - Celebrate, Cheers, Clap, Confused, Cool, Cry, Cuddle
@@ -172,7 +172,7 @@ The library includes 76+ reaction types:
 - Kiss, Laugh, Lick, Love
 - Mad, Nervous, No, Nom, Nosebleed, Nuzzle, Nyah
 - Pat, Peek, Pinch, Poke, Pout, Punch
-- Roll, Run, Sad, Scared, Shout, Shrug, Shy, Sigh, Sip, Slap
+- Roll, Run, Sad, Scared, Shout, Shrug, Shy, Sigh, Sing, Sip, Slap
 - Sleep, SlowClap, Smack, Smile, Smug, Sneeze, Sorry
 - Stare, Stop, Surprised, Sweat
 - Thumbsup, Tickle, Tired
